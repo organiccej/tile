@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://organiccej.github.io/marble-tile/sitemap.xml
